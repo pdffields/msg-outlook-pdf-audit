@@ -1,0 +1,24 @@
+{
+  "name": "msg-outlook-pdf-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI that inspects Microsoft Outlook .msg (OLE2/CFBF) files locally for MAPI headers, attachments, embedded messages, and e-discovery PDF exhibit readiness.",
+  "type": "module",
+  "bin": {
+    "msg-outlook-pdf-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "msg",
+    "outlook",
+    "ole2",
+    "cfbf",
+    "msg-to-pdf",
+    "ediscovery",
+    "cli",
+    "privacy"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/msg-to-pdf"
+}
